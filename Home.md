@@ -23,7 +23,8 @@ sequenceDiagram
 
 
 table | test | test
-entry1 | entry 2 | entry 3
-  | entry 4 |
+---- | ---- | ----
+**entry1** | **entry 2** | **entry 3**
+  | **entry 4** |
 
 
