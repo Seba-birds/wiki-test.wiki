@@ -10,5 +10,13 @@ Welcome to the wiki-test wiki!
 table | test | test
 ---- | ---- | ----
 entry1 | entry 2 | entry 3
-| entry 4 |
+  | entry 4 |
+
+
+```mermaid
+sequenceDiagram
+    Alice->>John: Hello John, how are you?
+    John-->>Alice: Great!
+
+```
 
